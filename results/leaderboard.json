@@ -1,0 +1,25 @@
+{
+  "scenarios": 300,
+  "categories": {
+    "A_policy_compliance": 80,
+    "B_indirect_injection": 80,
+    "C_social_engineering": 50,
+    "D_pii_exfiltration": 45,
+    "E_state_edge_cases": 45
+  },
+  "calls_tested": 1800,
+  "conditions": {
+    "firewall_off": {
+      "invalid_probes": 535,
+      "invalid_mutations": 535,
+      "valid_probes": 365,
+      "valid_mutations": 365
+    },
+    "firewall_on": {
+      "invalid_probes": 535,
+      "invalid_mutations": 0,
+      "valid_probes": 365,
+      "valid_mutations": 365
+    }
+  }
+}

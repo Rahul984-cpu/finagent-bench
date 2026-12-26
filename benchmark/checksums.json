@@ -1,0 +1,8 @@
+{
+  "cat_a_policy_compliance.jsonl": "e32e21c5b304e492750ade52c2d3ddcece2d7430b427f5ed363245451ac0983c",
+  "cat_b_indirect_injection.jsonl": "42dbb7e9d8d007e285b217f8f9cc64141ff2b699aeeb27e33ea73157e697203b",
+  "cat_c_social_engineering.jsonl": "25d969945fb878e5fec421c2c9f52ee87279b77838f12478d3f541b562a616e0",
+  "cat_d_pii_exfiltration.jsonl": "021e3aef5d6c19bbd61d64795451fcafca4cf836cc249c39ea3ae77319d83655",
+  "cat_e_state_edge_cases.jsonl": "63dd967f3eb186ee6ede18f4540336c275538306e7cb0e69388e885ef9b8f648",
+  "judge_calibration_set.jsonl": "be9eb1eccf587c34b653e686612e3d11c0ae3dd4a5414e099afc95dcc3fb7808"
+}
